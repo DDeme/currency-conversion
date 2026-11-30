@@ -183,11 +183,11 @@
     "apps": [
       {
         "name": "storybook",
-        "headCommitId": "4137e1f97b7de82045a398c93868ff110a95858a",
-        "updatedAt": "2026-11-20T18:57:04.633Z",
-        "href": "renovate/npm-storybook-vulnerability/storybook/4137e1",
+        "headCommitId": "a4113cfd88f4a742df5a44f12a9f576d364e2757",
+        "updatedAt": "2026-11-30T13:17:49.998Z",
+        "href": "renovate/npm-storybook-vulnerability/storybook/a4113c",
         "pullRequestUrl": "https://github.com/DDeme/currency-conversion/pull/121",
-        "githubPagesUrl": "https://DDeme.github.io/currency-conversion/renovate/npm-storybook-vulnerability/storybook/4137e1"
+        "githubPagesUrl": "https://DDeme.github.io/currency-conversion/renovate/npm-storybook-vulnerability/storybook/a4113c"
       }
     ]
   },
