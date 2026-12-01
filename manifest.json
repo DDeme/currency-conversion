@@ -147,11 +147,11 @@
     "apps": [
       {
         "name": "storybook",
-        "headCommitId": "02bb69d2289a0e0123c1948112b33e813d17c98f",
-        "updatedAt": "2026-11-20T18:58:32.147Z",
-        "href": "renovate/storybook-test-runner-0.x/storybook/02bb69",
+        "headCommitId": "4cdee64ad57a4a3d6fb8b266e46bc68dff70804f",
+        "updatedAt": "2026-12-01T01:25:12.616Z",
+        "href": "renovate/storybook-test-runner-0.x/storybook/4cdee6",
         "pullRequestUrl": "https://github.com/DDeme/currency-conversion/pull/114",
-        "githubPagesUrl": "https://DDeme.github.io/currency-conversion/renovate/storybook-test-runner-0.x/storybook/02bb69"
+        "githubPagesUrl": "https://DDeme.github.io/currency-conversion/renovate/storybook-test-runner-0.x/storybook/4cdee6"
       }
     ]
   },
