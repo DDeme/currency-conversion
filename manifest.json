@@ -15,11 +15,11 @@
     "apps": [
       {
         "name": "storybook",
-        "headCommitId": "8cb98b168243f7d4bb4d381066b035f935f6efad",
-        "updatedAt": "2026-11-30T13:19:18.586Z",
-        "href": "renovate/major-tanstack-query-monorepo/storybook/8cb98b",
+        "headCommitId": "07b9dc3a625c2660c451b34950c5883e8b9681d4",
+        "updatedAt": "2026-12-28T00:34:20.172Z",
+        "href": "renovate/major-tanstack-query-monorepo/storybook/07b9dc",
         "pullRequestUrl": "https://github.com/DDeme/currency-conversion/pull/41",
-        "githubPagesUrl": "https://DDeme.github.io/currency-conversion/renovate/major-tanstack-query-monorepo/storybook/8cb98b"
+        "githubPagesUrl": "https://DDeme.github.io/currency-conversion/renovate/major-tanstack-query-monorepo/storybook/07b9dc"
       }
     ]
   },
